@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" parallel="tests" name="Positive(failed)">
+    <classes>
+      <class name="udemy.SeleniumFrameWork.Actions">
+        <methods>
+          <include name="launchBrowser"/>
+          <include name="secondOrder"/>
+          <include name="closeBrowser"/>
+          <include name="action"/>
+        </methods>
+      </class> <!-- udemy.SeleniumFrameWork.Actions -->
+    </classes>
+  </test> <!-- Positive(failed) -->
+</suite> <!-- Failed suite [Suite] -->

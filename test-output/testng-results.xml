@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="6" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-23T21:28:09 IST" name="Suite" finished-at="2026-03-23T21:28:32 IST" duration-ms="23652">
+    <groups>
+      <group name="Purches">
+        <method signature="Actions.action(java.util.HashMap)[pri:0, instance:udemy.SeleniumFrameWork.Actions@3bf7ca37]" name="action" class="udemy.SeleniumFrameWork.Actions"/>
+      </group> <!-- Purches -->
+    </groups>
+    <test started-at="2026-03-23T21:28:09 IST" name="Negative" finished-at="2026-03-23T21:28:25 IST" duration-ms="15801">
+      <class name="udemy.SeleniumFrameWork.ErrorValidate">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:udemy.SeleniumFrameWork.ErrorValidate@5f8edcc5]" started-at="2026-03-23T21:28:09 IST" name="launchBrowser" finished-at="2026-03-23T21:28:20 IST" duration-ms="10819" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="action()[pri:1, instance:udemy.SeleniumFrameWork.ErrorValidate@5f8edcc5]" started-at="2026-03-23T21:28:20 IST" name="action" finished-at="2026-03-23T21:28:20 IST" duration-ms="109" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- action -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:udemy.SeleniumFrameWork.ErrorValidate@5f8edcc5]" started-at="2026-03-23T21:28:20 IST" name="closeBrowser" finished-at="2026-03-23T21:28:20 IST" duration-ms="61" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:udemy.SeleniumFrameWork.ErrorValidate@5f8edcc5]" started-at="2026-03-23T21:28:20 IST" name="launchBrowser" finished-at="2026-03-23T21:28:21 IST" duration-ms="1644" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="action23()[pri:2, instance:udemy.SeleniumFrameWork.ErrorValidate@5f8edcc5]" started-at="2026-03-23T21:28:21 IST" name="action23" finished-at="2026-03-23T21:28:25 IST" duration-ms="3088" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- action23 -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:udemy.SeleniumFrameWork.ErrorValidate@5f8edcc5]" started-at="2026-03-23T21:28:25 IST" name="closeBrowser" finished-at="2026-03-23T21:28:25 IST" duration-ms="62" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- udemy.SeleniumFrameWork.ErrorValidate -->
+    </test> <!-- Negative -->
+    <test started-at="2026-03-23T21:28:09 IST" name="Positive" finished-at="2026-03-23T21:28:32 IST" duration-ms="23652">
+      <class name="udemy.SeleniumFrameWork.Actions">
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:udemy.SeleniumFrameWork.Actions@3bf7ca37]" started-at="2026-03-23T21:28:09 IST" name="launchBrowser" finished-at="2026-03-23T21:28:19 IST" duration-ms="9935" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="action(java.util.HashMap)[pri:0, instance:udemy.SeleniumFrameWork.Actions@3bf7ca37]" started-at="2026-03-23T21:28:19 IST" name="action" data-provider="getData1" finished-at="2026-03-23T21:28:22 IST" duration-ms="3770" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{passwords=More@321, email=more@gmail1.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- action -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:udemy.SeleniumFrameWork.Actions@3bf7ca37]" started-at="2026-03-23T21:28:22 IST" name="closeBrowser" finished-at="2026-03-23T21:28:23 IST" duration-ms="59" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:udemy.SeleniumFrameWork.Actions@3bf7ca37]" started-at="2026-03-23T21:28:23 IST" name="launchBrowser" finished-at="2026-03-23T21:28:24 IST" duration-ms="1418" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="action(java.util.HashMap)[pri:0, instance:udemy.SeleniumFrameWork.Actions@3bf7ca37]" started-at="2026-03-23T21:28:24 IST" name="action" data-provider="getData1" finished-at="2026-03-23T21:28:28 IST" duration-ms="4071" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{passwords=Amrut, email=more@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- action -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:udemy.SeleniumFrameWork.Actions@3bf7ca37]" started-at="2026-03-23T21:28:28 IST" name="closeBrowser" finished-at="2026-03-23T21:28:28 IST" duration-ms="66" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:udemy.SeleniumFrameWork.Actions@3bf7ca37]" started-at="2026-03-23T21:28:28 IST" name="launchBrowser" finished-at="2026-03-23T21:28:30 IST" duration-ms="1492" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="secondOrder(java.util.HashMap)[pri:0, instance:udemy.SeleniumFrameWork.Actions@3bf7ca37]" started-at="2026-03-23T21:28:30 IST" name="secondOrder" data-provider="getData1" finished-at="2026-03-23T21:28:30 IST" depends-on-methods="udemy.SeleniumFrameWork.Actions.action" duration-ms="541" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{passwords=More@321, email=more@gmail1.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- secondOrder -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:udemy.SeleniumFrameWork.Actions@3bf7ca37]" started-at="2026-03-23T21:28:30 IST" name="closeBrowser" finished-at="2026-03-23T21:28:30 IST" duration-ms="66" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+        <test-method is-config="true" signature="launchBrowser()[pri:0, instance:udemy.SeleniumFrameWork.Actions@3bf7ca37]" started-at="2026-03-23T21:28:30 IST" name="launchBrowser" finished-at="2026-03-23T21:28:32 IST" duration-ms="1609" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchBrowser -->
+        <test-method signature="secondOrder(java.util.HashMap)[pri:0, instance:udemy.SeleniumFrameWork.Actions@3bf7ca37]" started-at="2026-03-23T21:28:32 IST" name="secondOrder" data-provider="getData1" finished-at="2026-03-23T21:28:32 IST" depends-on-methods="udemy.SeleniumFrameWork.Actions.action" duration-ms="534" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{passwords=Amrut, email=more@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- secondOrder -->
+        <test-method is-config="true" signature="closeBrowser()[pri:0, instance:udemy.SeleniumFrameWork.Actions@3bf7ca37]" started-at="2026-03-23T21:28:32 IST" name="closeBrowser" finished-at="2026-03-23T21:28:32 IST" duration-ms="67" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- closeBrowser -->
+      </class> <!-- udemy.SeleniumFrameWork.Actions -->
+    </test> <!-- Positive -->
+  </suite> <!-- Suite -->
+</testng-results>
